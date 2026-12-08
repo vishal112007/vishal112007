@@ -1,98 +1,64 @@
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=180&section=header&text=Vishal%20G&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20IT%20%C2%B7%20Sathyabama%20University&descAlignY=58&descSize=16" width="100%" />
 
-# Hi, I'm Vishal G 👋
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Learning+Python+from+scratch;Building+projects%2C+not+just+notes;Pre-final+year+%7C+Chennai%2C+India" alt="Typing intro" />
+</p>
 
-### B.Tech Information Technology Student | Sathyabama University
+<br>
 
-*Learning every day. Building one project at a time.* 🚀
+```python
+class Vishal:
+    name = "Vishal G"
+    college = "Sathyabama University"
+    course = "B.Tech Information Technology"
+    year = "3rd year"
 
-![Python](https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-Exploring-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-Exploring-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-AR%2FVR-000000?style=for-the-badge&logo=unity&logoColor=white)
+    learning = ["Python", "Streamlit", "Flask", "SQL (next)"]
+    background = ["Unity", "AR / VR"]
 
-</div>
+    def goal(self):
+        return "Get placed by building real projects"
+```
 
----
+<br>
 
-## 🎓 About Me
+### Tech I work with
 
-- 🏫 Pre-final year **B.Tech IT** student at **Sathyabama University**
-- 🐍 Currently learning **Python** with a project-first approach
-- 🥽 Built AR/VR projects using **Unity**
-- 🎯 Goal: Land a great tech job through real projects, not just theory
-- 🌱 Learning in small steps, every single day
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+</p>
 
----
+### What I'm building
 
-## 🛠️ Skills & Tools
+| Project | Status | Stack |
+|---|---|---|
+| Resume Skill Matcher | In progress | Python, Streamlit, Groq, Pandas |
+| Government Scheme Finder | Planned | Python, Streamlit, Groq |
+| PDF Tools Website | Planned | Python, Flask, pypdf |
+| AR Flashcards (college) | Done | Unity, AR Foundation |
 
-| Area | What I use |
-|------|------------|
-| **Languages** | Python (learning), C# (basics, Unity) |
-| **Web / Apps** | Streamlit, Flask (learning) |
-| **Data** | Pandas, CSV |
-| **AI / APIs** | Groq API |
-| **AR / VR** | Unity, AR image recognition |
-| **Tools** | Git, GitHub, VS Code, Word |
+### Currently
 
----
+- Learning Python by building small projects
+- Working on my Resume Skill Matcher with a Netflix-style dark UI
+- Preparing for placements in 2027
 
-## 🚀 Projects
+<br>
 
-### 🎬 Resume Skill Matcher *(in progress)*
-A Streamlit app that reads resumes from a CSV, uses AI to tag skills, and matches them to a job description.
-**Tech:** Python, Streamlit, Groq API, Pandas
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" height="150" />
+</p>
 
-### 🏛️ Government Scheme Finder *(planned)*
-An app that helps people find government schemes they are eligible for.
-**Tech:** Python, Streamlit, Groq API
+<p align="center">
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-### 📄 PDF Tools Website *(planned)*
-A simple website to merge, split and manage PDF files.
-**Tech:** Python, Flask, pypdf
-
-### 🥽 AR Projects *(college)*
-Augmented Reality projects built during my B.Tech, including an AR flashcards app and a cinema poster AR experience.
-**Tech:** Unity, AR Foundation
-
----
-
-## 🗺️ My Learning Roadmap
-
-- [x] Basics of Unity and AR
-- [ ] Python basics (variables, loops, lists, functions)
-- [ ] First real Python projects
-- [ ] SQL basics
-- [ ] Web app with login and database
-- [ ] Internship
-- [ ] DSA basics
-- [ ] Placement preparation
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-<!-- Replace YOUR_USERNAME with your GitHub username -->
-![Vishal's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-## 📫 Let's Connect
-
-- 💼 LinkedIn: [Add your link here](https://linkedin.com/in/YOUR_LINKEDIN)
-- 📧 Email: your.email@example.com
-
----
-
-<div align="center">
-
-⭐ *"Small steps every day lead to big results."* ⭐
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" />
